@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>cadastro</title>
+</head>
+<body>
+  
+    <div>
+       <h1>cadastro de devs </h1> 
+       <p>complete suas informações</p>
+       <br>
+    </div>
+   <form>
+
+    
+    <fieldset>
+        <div>
+          <b>  <label>nome</label> </b>
+            <input type "text" name "nome" id "nome">
+        </div>
+
+        <div>
+           <b> <label>sobrenome</label> </b>
+            <input type "text" name "sobrenome" id "sobrenome">
+        </div>
+
+        <div>
+          <b>  <label>email</label> </b>
+            <input type "email" name "email" id "email">
+        </div>
+    </fieldset>
+   
+    <div>
+        <label>Qual lado da aplicação você desenvolve?</label>
+        <label>
+            <input type="radio" name="devweb" value="front-end" checked>front-end
+        </label>
+        <label>
+            <input type="radio" name="devweb" value="back-end">back-end
+        </label>
+        <label>
+            <input type="radio" name="devweb" value="fullstack">fullstack
+        </label>
+    </div>
+        <b><label>senioridade</label> </b>
+         <select id "senioridade">
+            <option selected disabled value="">selecione</option>
+            <option>junior</option>
+            <option>pleno</option>
+            <option>senior</option>
+        </select>
+    <div>
+        <fieldset>
+            <div>
+            <b> <label for="">selecione as tecnologias que utiliza:</label>  </b>
+             <input type="checkbox" id="tecnologia1" name="tecnologia1" value="html">
+             <label for="tecnologia">html</label>
+             <input type="checkbox" id="tecnologia2" name="tecnologia2" value="css">
+             <label for="tecnologia2">css</label>
+             <input type="checkbox" id="tecnologia3" name="tecnologia3" value="Javascript">
+             <label for ="tecnologia3" >Javascript</label>
+             <input type="checkbox" id="tecnologia4" name="tecnologia4" value="php">
+             <label for="tecnologia4">php</label>
+             <input type="checkbox" id="tecnologia5" name="tecnologia5" value="c#">
+             <label for="tecnologia5">c#</label>
+             <input type="checkbox" id="tecnologia6" name="tecnologia6" value="python">
+             <label for="tecologias">python</label>
+             <input type="checkbox" id="tecnologia7" name="tecnologia7" value="java">
+             <label for="tecnologia7">java</label>
+ </div> 
+</fieldset>
+    <div>
+        <br>
+        <label>conte um pouco da sua experiência</label>
+        <textarea for "6" style "width:26em' id "experiência"></textarea>
+        <button type="submit"> Concluído</button>
+    </div>
+   
+</form>
+</body>
+</html>
